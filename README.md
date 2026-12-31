@@ -23,7 +23,7 @@ The React UI that talks to this API lives in a separate repo: **[AI_Assistant_Fr
 - [Project layout](#project-layout)
 - [Configuration: dev vs prod](#configuration-dev-vs-prod)
 - [Security notes](#security-notes)
-- [Deploying to Azure](#deploying-to-azure)
+- [Deployment](#deployment)
 - [Troubleshooting](#troubleshooting)
 
 ---
@@ -500,7 +500,7 @@ AI_Assistant_Backend/
 ├── docker-compose.yml       # Postgres 16 + pgvector on host port 5433
 ├── requirements.txt         # pinned dependencies
 ├── startup.sh               # production entrypoint (migrate, cache table, collectstatic, seed, gunicorn)
-├── DEPLOY_AZURE.md          # step-by-step Azure deployment
+├── docs/DEPLOYMENT.md       # where it runs, the move to Render, Azure setup
 ├── .env.example             # template — copy to .env
 └── manage.py
 ```
@@ -536,9 +536,9 @@ In production, `DEBUG` is off, the API renders JSON only, CORS is restricted to 
 
 ---
 
-## Deploying to Azure
+## Deployment
 
-See **[DEPLOY_AZURE.md](DEPLOY_AZURE.md)** for step-by-step portal instructions: PostgreSQL Flexible Server with pgvector, App Service, Static Web Apps, and OpenAI or Azure OpenAI.
+See **[DEPLOYMENT.md](docs/DEPLOYMENT.md)** for where the app runs now and step-by-step portal instructions: Neon PostgreSQL with pgvector, App Service, Static Web Apps, and OpenAI or Azure OpenAI.
 
 ---
 
